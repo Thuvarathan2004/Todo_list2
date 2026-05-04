@@ -1,0 +1,124 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+  }
+  
+  body {
+    height: 100vh;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  /* Glass Card */
+  .card {
+    width: 350px;
+    padding: 20px;
+    border-radius: 20px;
+    backdrop-filter: blur(15px);
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+  }
+  
+  h2 {
+    text-align: center;
+    margin-bottom: 15px;
+  }
+  
+  /* Input */
+  form {
+    display: flex;
+    margin-bottom: 15px;
+  }
+  
+  form input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+  }
+  
+  form button {
+    margin-left: 10px;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 10px;
+    background: #00c9a7;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+  }
+  
+  /* Filters */
+  .filters {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+  }
+  
+  .filters button {
+    flex: 1;
+    margin: 2px;
+    padding: 8px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    background: rgba(255,255,255,0.2);
+    color: white;
+  }
+  
+  .filters button.active {
+    background: #00c9a7;
+  }
+  
+  /* Task List */
+  ul {
+    list-style: none;
+    max-height: 300px;
+    overflow-y: auto;
+  }
+  
+  li {
+    background: rgba(255,255,255,0.2);
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: 0.3s;
+  }
+  
+  li:hover {
+    transform: scale(1.02);
+  }
+  
+  /* Completed */
+  li.completed span {
+    text-decoration: line-through;
+    opacity: 0.6;
+  }
+  
+  /* Buttons */
+  .actions button {
+    margin-left: 5px;
+    border: none;
+    padding: 5px 8px;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  
+  .complete {
+    background: #00c9a7;
+    color: white;
+  }
+  
+  .delete {
+    background: #ff4d4d;
+    color: white;
+  }
